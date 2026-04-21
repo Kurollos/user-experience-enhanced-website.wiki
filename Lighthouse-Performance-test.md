@@ -1,73 +1,23 @@
-Lighthouse Performance test – Milledoni cadeau categoriepagina
+**Lighthouse Performance test – Milledoni categoriepagina (Mobile & Desktop)**
 
-Voor deze opdracht heb ik een Lighthouse Performance test uitgevoerd op de cadeau categoriepagina van Milledoni.
+Voor deze opdracht heb ik een Lighthouse Performance test uitgevoerd op de categoriepagina van Milledoni waarbij ik zowel de mobile als de desktop versie heb getest om te bekijken hoe de website presteert op verschillende apparaten.
 
-Werkwijze
-Ik ben naar de website gegaan en heb de DevTools geopend in mijn browser. Daarna ben ik naar het tabblad Lighthouse gegaan.
-Hier heb ik alleen Performance geselecteerd. Ook heb ik gecontroleerd dat Clear storage aan stond en dat de throttling op default stond.
+**Mobile Test**
+<img width="959" height="471" alt="image" src="https://github.com/user-attachments/assets/c13052c0-32f7-4844-95ec-cf59ef7d12a8" />
+De mobile versie van de pagina laat zien dat de website een goede performance heeft en dat de pagina redelijk snel laadt waardoor de eerste content vlot zichtbaar wordt en de gebruiker niet lang hoeft te wachten voordat de website bruikbaar is.
 
-Vervolgens heb ik eerst een test uitgevoerd voor de mobile versie van de website. Na het uitvoeren van de test heb ik een screenshot gemaakt van de score en deze toegevoegd aan mijn Wiki.
+De pagina scoort goed op snelheid en stabiliteit omdat de layout niet verspringt tijdens het laden en de visuele opbouw soepel verloopt, maar er zijn nog wel verbeterpunten zoals het gebruik van JavaScript dat nog niet volledig geoptimaliseerd is, het laden van ongebruikte code en kleine verbeteringen in toegankelijkheid zoals labels, contrast en duidelijke links.
 
-Daarna heb ik de resultaten bekeken. Ik heb gekeken naar de metrics, diagnostics en insights. Hierbij heb ik in mijn eigen woorden opgeschreven wat de resultaten betekenen en wat goed en slecht gaat.
+**Desktop Test**
+<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/8bd3c543-28aa-4b72-b025-30b61e4334ad" />
+De desktop versie van de website presteert zeer goed en is duidelijk sneller dan de mobile versie omdat de pagina bijna direct wordt geladen en de content snel zichtbaar is waardoor de website erg soepel en responsief aanvoelt.
 
+De desktop test laat zien dat de performance op dit apparaat beter is doordat de laadtijden korter zijn en de interactie direct werkt, maar ook hier zijn nog kleine verbeterpunten aanwezig zoals het verder optimaliseren van JavaScript, het efficiënter laden van afbeeldingen en verbeteringen in toegankelijkheid.
 
+Vergelijking mobile en desktop
 
+Het grootste verschil tussen mobile en desktop is dat desktop veel sneller laadt en soepeler werkt terwijl mobile iets meer tijd nodig heeft om de pagina volledig te laden doordat mobiele apparaten minder krachtig zijn en gevoeliger zijn voor zware bestanden en scripts.
 
-****Mobile test****
-<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/a8a35bcd-9555-469e-963b-c98fb8a8b9b7" />
-Uit de mobile test blijkt dat de website redelijk goed presteert, maar nog wel verbeterpunten heeft.
+Conclusie
 
-De pagina laadt snel genoeg en de eerste content verschijnt vrij snel. De layout blijft stabiel en verspringt niet tijdens het laden, wat positief is voor de gebruikerservaring.
-
-Toch zijn er ook verbeterpunten zichtbaar:
-
-sommige JavaScript bestanden zorgen voor lichte vertraging
-er wordt nog ongebruikte code geladen
-de toegankelijkheid kan beter (zoals labels en contrast)
-afbeeldingen kunnen iets beter geoptimaliseerd worden
-
-Hierdoor is de website bruikbaar, maar niet optimaal geoptimaliseerd.
-
-
-****Desktop test****
-<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/aae07277-100d-453e-b751-bf327e7dc8f5" />
-
-Desktop test
-Daarna heb ik de test opnieuw uitgevoerd voor de desktopversie. Ook hiervan heb ik een screenshot gemaakt en toegevoegd aan mijn Wiki.
-De desktopversie presteert zeer goed. De website laadt extreem snel en reageert direct.
-
-Wat opvalt:
-
-de pagina wordt bijna direct zichtbaar
-er is geen vertraging in interactie
-de layout blijft stabiel
-de website voelt soepel en snel aan
-
-Dit komt doordat desktop apparaten meer rekenkracht hebben en beter omgaan met zware bestanden.
-
-****Verschillen tussen mobile en desktop****
-Het grootste verschil tussen mobile en desktop is de snelheid.
-
-Op mobile:
-is de website iets trager
-worden meer beperkingen zichtbaar door apparaten en verbinding
-zijn optimalisaties belangrijker
-
-Op desktop:
-laadt de website bijna direct
-is er geen merkbare vertraging
-werkt alles soepeler
-
-Dit laat zien dat de website veel beter geoptimaliseerd is voor desktop dan voor mobile.
-
-****Conclusie****
-De cadeau categoriepagina van Milledoni presteert over het algemeen goed.
-
-Desktop performance is uitstekend
-Mobile performance is goed maar kan nog beter
-
-De belangrijkste verbeterpunten liggen bij:
-
-optimalisatie van JavaScript
-toegankelijkheid verbeteren
-en het optimaliseren van afbeeldingen
+De Milledoni categoriepagina presteert over het algemeen goed tot zeer goed waarbij de desktop versie uitstekend scoort en de mobile versie goed werkt maar nog verbeterd kan worden door optimalisatie van JavaScript, afbeeldingen en toegankelijkheid.
